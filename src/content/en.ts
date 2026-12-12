@@ -89,7 +89,7 @@ export const en: Dict = {
       },
       {
         title: "Artificial Intelligence",
-        text: "AI models and AI-powered tools — Claude Code, Whisper, ElevenLabs, the OpenAI API — and finding where they make a product genuinely better.",
+        text: "AI models and AI-powered tools — the OpenAI API, Whisper, ElevenLabs, on-device ONNX models — and finding where they make a product genuinely better.",
         program: "neural",
       },
       {
@@ -125,6 +125,26 @@ export const en: Dict = {
     title: ["Built, shipped, ", "and still learning", "."],
     intro: "A few things I've designed and built — for companies, for clients and for myself.",
     items: [
+      {
+        title: "JawView",
+        kind: "Medical 3D · Startup",
+        text: "Turns an ordinary panoramic dental X-ray into an estimated, interactive 3D jaw that runs in any browser — so patients finally see what the doctor sees. 32 selectable teeth linked to a dental chart, a simple Patient Mode for phones, private local import (files never leave the device), three languages and an offline Windows app. 1st place at Startup at the Desk.",
+        stack: ["React", "TypeScript", "Three.js", "React Three Fiber", "ONNX Runtime", "Electron"],
+        link: { label: "Live demo", href: site.jawview },
+      },
+      {
+        title: "Mugalim",
+        kind: "EdTech · AI platform",
+        text: "An AI workspace for teachers in Kyrgyzstan: curriculum plan → lesson plan → materials and tests in minutes instead of evenings, with the teacher always having the final say. Deputy heads approve, principals see the whole school, the education department gets reports without paperwork. Piloted at Gymnasium No. 1 in Kant: 29 staff connected and 47 AI-made materials in the first two weeks.",
+        stack: ["Next.js", "TypeScript", "PostgreSQL", "AI APIs", "Docker"],
+        link: { label: "Website", href: site.mugalim },
+      },
+      {
+        title: "Meyman",
+        kind: "Travel tech · AI",
+        text: "Tourism in Kyrgyzstan in one system: software for hotels, a cabinet for travel agencies and a website for tourists with an AI travel assistant that helps plan a trip. Live and running a pilot.",
+        stack: ["Web platform", "AI assistant", "B2B + B2C"],
+      },
       {
         title: "LikeTime",
         kind: "Full-stack system",
@@ -168,7 +188,7 @@ export const en: Dict = {
   path: {
     label: "Experience & achievements",
     title: ["The path ", "so far", "."],
-    intro: "Education, real work, competition and community — six chapters that shaped how I learn and build.",
+    intro: "Education, real work, competition and community — seven chapters that shaped how I learn and build.",
     more: "Keep scrolling",
     items: [
       {
@@ -181,7 +201,14 @@ export const en: Dict = {
         kind: "Development",
         title: "AALAM Digital",
         role: "Developer",
-        text: "Real projects, real deadlines: courses, a student cabinet, analytics and video for AALAM Academy. This is where ideas turn into shipped products.",
+        text: "Real projects, real deadlines: the Mugalim and Meyman products, plus courses, a student cabinet, analytics and video for AALAM Academy. This is where ideas turn into shipped products.",
+      },
+      {
+        kind: "Achievement",
+        title: "Startup at the Desk",
+        role: "1st place · JawView",
+        text: "First place with JawView — 3D from an ordinary dental X-ray. Next stop: presenting the project at a forum in China.",
+        highlight: "1st",
       },
       {
         kind: "Achievement",

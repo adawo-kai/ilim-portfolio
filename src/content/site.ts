@@ -15,6 +15,8 @@ export const site = {
   telegram: "https://t.me/adawo_creator",
   instagram3d: "https://www.instagram.com/eree2l/",
   argus: "https://github.com/adawo-kai/B001_Argus_Prototype",
+  jawview: "https://jawview.vercel.app",
+  mugalim: "https://mugalim.aalam.team",
   linkedin: "", // TODO(Ilim): paste your LinkedIn URL — the row shows "soon" while empty
 } as const;
 
@@ -23,7 +25,7 @@ export const stack = {
   backend: ["Java", "Spring Boot", "Node.js", "Express", "Python", "Telegram bots", "MySQL", "PostgreSQL", "Supabase", "SQLite", "Flyway"],
   web: ["TypeScript", "JavaScript", "React", "Next.js", "Astro", "Vite", "Tailwind CSS", "React Native", "Expo", "HTML", "CSS"],
   motion: ["GSAP", "HyperFrames", "Remotion", "Three.js", "Blender", "FFmpeg", "Playwright"],
-  ai: ["Claude Code", "MCP", "Whisper", "ElevenLabs", "OpenAI API"],
+  ai: ["OpenAI API", "Whisper", "ElevenLabs", "MCP", "ONNX Runtime"],
   ops: ["Docker", "Vercel", "Nginx", "Git", "GitHub Actions", "Maven"],
   home: ["Java", "Spring Boot"],
 };
