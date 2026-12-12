@@ -18,7 +18,7 @@ export const site = {
   argus: "https://github.com/adawo-kai/B001_Argus_Prototype",
   jawview: "https://jawview.vercel.app",
   mugalim: "https://mugalim.aalam.team",
-  linkedin: "", // TODO(Ilim): paste your LinkedIn URL — the row shows "soon" while empty
+  linkedin: "https://www.linkedin.com/in/ilim-a-032126456/",
 } as const;
 
 /** The GitHub profile README stack, shared by both languages. */
