@@ -128,8 +128,8 @@ export const en: Dict = {
       {
         title: "JawView",
         kind: "Lead developer · Medical 3D",
-        text: "I'm the lead developer of JawView — it turns an ordinary panoramic dental X-ray into an estimated, interactive 3D jaw right in the browser, so patients finally see what the doctor sees. 32 selectable teeth linked to a dental chart, a simple Patient Mode for phones, private local import (files never leave the device), three languages and an offline Windows app. 1st place at Startup at the Desk.",
-        stack: ["React", "TypeScript", "Three.js", "React Three Fiber", "ONNX Runtime", "Electron"],
+        text: "I'm one of the creators and the lead developer of JawView — it opens a 3D dental scan (CBCT) straight from the clinic's disc in any browser, no installation, and explains it in plain words: mark where it hurts, see crowns and implants on the model, print a report for the doctor. The scan never leaves the device. Next: a platform connecting clinics and patients. 1st place at Startup at the Desk; preparing for an international forum in China.",
+        stack: ["TypeScript", "WebGL2", "DICOM", "PWA · offline"],
         links: [{ label: "Live demo", href: site.jawview }],
       },
       {
@@ -216,7 +216,7 @@ export const en: Dict = {
         kind: "Achievement",
         title: "Startup at the Desk",
         role: "1st place · JawView",
-        text: "First place with JawView — 3D from an ordinary dental X-ray. Next stop: presenting the project at a forum in China.",
+        text: "First place with JawView — a 3D dental scan viewer that runs in any browser. Next stop: presenting the project at an international forum in China.",
         highlight: "1st",
       },
       {
