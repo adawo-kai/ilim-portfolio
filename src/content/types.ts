@@ -58,7 +58,7 @@ export type Dict = {
     aside: string;
     title: Accented;
     intro: string;
-    items: { title: string; kind: string; text: string; stack: string[]; link?: { label: string; href: string } }[];
+    items: { title: string; kind: string; text: string; stack: string[]; links?: { label: string; href: string }[] }[];
   };
   path: {
     label: string;

@@ -47,19 +47,20 @@ export default function Work() {
                   </li>
                 ))}
               </ul>
-              {item.link ? (
+              {item.links?.map((link) => (
                 <a
-                  href={item.link.href}
+                  key={link.href}
+                  href={link.href}
                   target="_blank"
                   rel="noreferrer"
                   className="label group/link inline-flex items-center gap-2 text-accent"
                 >
-                  <span className="ulink pb-0.5">{item.link.label}</span>
+                  <span className="ulink pb-0.5">{link.label}</span>
                   <span aria-hidden="true" className="transition-transform duration-500 group-hover/link:translate-x-1 group-hover/link:-translate-y-1">
                     ↗
                   </span>
                 </a>
-              ) : null}
+              ))}
             </div>
           </li>
         ))}

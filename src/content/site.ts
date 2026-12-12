@@ -14,6 +14,7 @@ export const site = {
   github: "https://github.com/adawo-kai",
   telegram: "https://t.me/adawo_creator",
   instagram3d: "https://www.instagram.com/eree2l/",
+  instagramReels: "https://www.instagram.com/adawo.kai/",
   argus: "https://github.com/adawo-kai/B001_Argus_Prototype",
   jawview: "https://jawview.vercel.app",
   mugalim: "https://mugalim.aalam.team",
