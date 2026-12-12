@@ -130,7 +130,10 @@ export const en: Dict = {
         kind: "Lead developer · Medical 3D",
         text: "I'm one of the creators and the lead developer of JawView — it opens a 3D dental scan (CBCT) straight from the clinic's disc in any browser, no installation, and explains it in plain words: mark where it hurts, see crowns and implants on the model, print a report for the doctor. The scan never leaves the device. Next: a platform connecting clinics and patients. 1st place at Startup at the Desk; preparing for an international forum in China.",
         stack: ["TypeScript", "WebGL2", "DICOM", "PWA · offline"],
-        links: [{ label: "Live demo", href: site.jawview }],
+        links: [
+          { label: "Live demo", href: site.jawview },
+          { label: "Article on DEV", href: site.jawviewArticle },
+        ],
       },
       {
         title: "Mugalim",

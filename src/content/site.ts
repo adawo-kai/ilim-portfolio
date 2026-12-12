@@ -17,6 +17,7 @@ export const site = {
   instagramReels: "https://www.instagram.com/adawo.kai/",
   argus: "https://github.com/adawo-kai/B001_Argus_Prototype",
   jawview: "https://jawview-delta.vercel.app",
+  jawviewArticle: "https://dev.to/adawokai/a-3d-scan-of-your-jaw-shouldnt-need-a-windows-program-so-we-built-jawview-2oah",
   mugalim: "https://mugalim.aalam.team",
   linkedin: "https://www.linkedin.com/in/ilim-a-032126456/",
 } as const;
